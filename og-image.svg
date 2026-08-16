@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F7F6F1"/>
+  <rect width="1200" height="12" fill="#176B45"/>
+  <g transform="translate(120,170)">
+    <circle cx="80" cy="70" r="40" fill="#176B45"/>
+    <circle cx="150" cy="50" r="46" fill="#C99A3D"/>
+    <circle cx="220" cy="70" r="40" fill="#176B45"/>
+    <path d="M20 210 a60 60 0 0 1 120 0 M90 198 a60 60 0 0 1 120 0 M160 210 a60 60 0 0 1 120 0" fill="#12352A"/>
+    <rect x="30" y="238" width="240" height="22" rx="11" fill="#176B45"/>
+    <rect x="62" y="276" width="176" height="22" rx="11" fill="#C99A3D"/>
+  </g>
+  <text x="470" y="250" font-family="'Zilla Slab', Georgia, serif" font-size="72" font-weight="700" fill="#242824">AssociatedWelfare</text>
+  <text x="474" y="326" font-family="'DejaVu Sans', sans-serif" font-size="33" font-weight="700" fill="#176B45">Keep the society&#8217;s records where the</text>
+  <text x="474" y="370" font-family="'DejaVu Sans', sans-serif" font-size="33" font-weight="700" fill="#176B45">society can see them.</text>
+  <text x="474" y="432" font-family="'DejaVu Sans', sans-serif" font-size="25" fill="#4A524C">Members, contributions, support events and society</text>
+  <text x="474" y="468" font-family="'DejaVu Sans', sans-serif" font-size="25" fill="#4A524C">property — for welfare societies, from a phone.</text>
+  <rect y="566" width="1200" height="64" fill="#12352A"/>
+  <text x="88" y="607" font-family="'DejaVu Sans', sans-serif" font-size="26" font-weight="700" fill="#F7F6F1">associatedwelfare.cseco.co.ke</text>
+  <text x="880" y="607" font-family="'DejaVu Sans', sans-serif" font-size="24" fill="#CFDCD2">A kilimo.tech product</text>
+</svg>
