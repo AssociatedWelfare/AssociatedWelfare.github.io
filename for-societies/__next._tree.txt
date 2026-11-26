@@ -1,3 +1,5 @@
-:HL["/_next/static/chunks/c9c2f4546426e5ac.css","style"]
+:HL["/_next/static/chunks/2kniqwxnx38v5.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap","style"]
-0:{"buildId":"o7wCBP4D16rRjPTMdXl46","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"for-societies","paramType":null,"paramKey":"for-societies","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"for-societies","h":64,"c":"$Q2"}]]
+0:{"b":"8DOkBZdN75Y2LlNhGMvtz","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
